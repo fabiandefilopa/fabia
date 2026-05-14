@@ -103,7 +103,7 @@ function CardPlan({ plan }: { plan: Plan }) {
           className="relative h-full rounded-3xl p-[2px] shadow-xl"
           style={{ background: "var(--gradiente-fabia-135)" }}
         >
-          <div className="flex h-full flex-col rounded-[calc(1.5rem-2px)] bg-white p-7 md:p-8">
+          <div className="flex h-full flex-col rounded-[calc(1.5rem-2px)] bg-white p-6 md:p-8">
             <CardContenido plan={plan} />
           </div>
         </div>
@@ -112,7 +112,7 @@ function CardPlan({ plan }: { plan: Plan }) {
   }
 
   return (
-    <div className="flex h-full flex-col rounded-3xl border border-[#E5E7EB] bg-white p-7 md:p-8">
+    <div className="flex h-full flex-col rounded-3xl border border-[#E5E7EB] bg-white p-6 md:p-8">
       <CardContenido plan={plan} />
     </div>
   );

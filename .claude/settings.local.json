@@ -16,7 +16,9 @@
       "Bash(ls -lt \"C:/Users/marti/OneDrive/Escritorio/\" 2>&1 | head -30; echo \"---SVGs en escritorio---\"; ls -lt \"C:/Users/marti/OneDrive/Escritorio/\"*.svg 2>&1 | head -10)",
       "Read(//c/Users/marti/OneDrive/Escritorio/**)",
       "Bash(cp \"C:/Users/marti/OneDrive/Escritorio/clean-modern-vector-wordmark-logo-of-the-single-wo \\(1\\).svg\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/logo-fabia.svg\" && ls -la \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/logo-fabia.svg\")",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(git add *)",
+      "Bash(git -c 'user.name=fabIA dev' -c user.email=hola@fabia.com.ar commit -m ' *)"
     ],
     "additionalDirectories": [
       "C:\\Users\\marti\\OneDrive\\Escritorio"

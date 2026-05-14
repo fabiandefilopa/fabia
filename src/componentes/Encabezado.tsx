@@ -23,8 +23,7 @@ export default function Encabezado() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-6 md:py-4">
         {/* Logo */}
         <a href="#" className="flex-shrink-0" aria-label="fabIA — Inicio">
-          <LogoFabia tamano="sm" className="md:hidden" />
-          <LogoFabia tamano="md" className="hidden md:inline-flex" />
+          <LogoFabia tamano="md" />
         </a>
 
         {/* Nav desktop */}

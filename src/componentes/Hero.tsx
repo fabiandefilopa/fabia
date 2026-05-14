@@ -12,7 +12,7 @@ export default function Hero() {
             Coaching individual · Argentina
           </div>
 
-          <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-[#0B0B0B] sm:text-5xl md:text-6xl lg:text-[60px]">
+          <h1 className="mb-6 text-[2rem] font-extrabold leading-[1.08] tracking-tight text-[#0B0B0B] sm:text-5xl md:text-6xl lg:text-[60px]">
             Coaching individual en{" "}
             <span className="texto-degradado">Inteligencia Artificial</span>
           </h1>
@@ -21,19 +21,19 @@ export default function Hero() {
             Te formo para que uses herramientas de IA en tu trabajo y en tu día a día. Dos programas según tu punto de partida: <strong className="text-[#0B0B0B]">Esencial</strong> si no tenés experiencia previa, y <strong className="text-[#0B0B0B]">Pro</strong> si ya las usás y querés llegar a automatizaciones y agentes.
           </p>
 
-          <div className="flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
+          <div className="flex w-full flex-col items-stretch justify-center gap-3 sm:w-auto sm:flex-row sm:items-center lg:justify-start">
             <a
               href={enlaceWhatsAppPor("diagnostico")}
               target="_blank"
               rel="noopener noreferrer"
-              className="boton-primario inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold text-white"
+              className="boton-primario inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold text-white sm:w-auto"
             >
               <MessageCircle size={18} />
               Consulta inicial sin cargo
             </a>
             <a
               href="#niveles"
-              className="boton-secundario inline-flex items-center gap-2 rounded-full border border-[#E5E7EB] bg-white px-7 py-3.5 text-base font-semibold text-[#0B0B0B]"
+              className="boton-secundario inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#E5E7EB] bg-white px-7 py-3.5 text-base font-semibold text-[#0B0B0B] sm:w-auto"
             >
               Ver los programas
               <ArrowRight size={18} />
@@ -46,7 +46,7 @@ export default function Hero() {
         </div>
 
         {/* Visual */}
-        <div className="w-full max-w-md flex-shrink-0 lg:max-w-lg">
+        <div className="w-full max-w-sm flex-shrink-0 sm:max-w-md lg:max-w-lg">
           <MockupChat />
         </div>
       </div>
