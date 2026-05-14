@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/marti/nexoapp\" 2>&1 | head -50)",
+      "Read(//c/Users/marti/nexoapp/**)",
+      "WebSearch",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(cp \"C:/Users/marti/nexoapp/public/favicon.ico\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/favicon.ico\")",
+      "Bash(cp \"C:/Users/marti/nexoapp/public/favicon-16x16.png\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/favicon-16x16.png\")",
+      "Bash(cp \"C:/Users/marti/nexoapp/public/favicon-32x32.png\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/favicon-32x32.png\")",
+      "Bash(cp \"C:/Users/marti/nexoapp/public/icon-192.png\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/icon-192.png\")",
+      "Bash(cp \"C:/Users/marti/nexoapp/public/icon-512.png\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/icon-512.png\")",
+      "Bash(cat \"C:/Users/marti/.claude/settings.json\" 2>&1 || echo \"FILE_NOT_FOUND\")",
+      "Read(//c/Users/marti/.claude/**)",
+      "Bash(ls -lt \"C:/Users/marti/OneDrive/Escritorio/\" 2>&1 | head -30; echo \"---SVGs en escritorio---\"; ls -lt \"C:/Users/marti/OneDrive/Escritorio/\"*.svg 2>&1 | head -10)",
+      "Read(//c/Users/marti/OneDrive/Escritorio/**)",
+      "Bash(cp \"C:/Users/marti/OneDrive/Escritorio/clean-modern-vector-wordmark-logo-of-the-single-wo \\(1\\).svg\" \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/logo-fabia.svg\" && ls -la \"c:/Users/marti/OneDrive/Escritorio/FABIA WEB/public/logo-fabia.svg\")",
+      "Bash(npm run *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\marti\\OneDrive\\Escritorio"
+    ]
+  }
+}
